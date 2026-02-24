@@ -12,3 +12,9 @@ A professional **Mattress Manufacturing Company** is responsible for designing, 
 Everbright Bedding also caters to customized mattress requirements for homes, hotels, and institutions. By offering size, firmness, and material options, the company ensures customer satisfaction across different segments.
 ## Conclusion
 Choosing the right **Mattress Manufacturing Company** is essential for achieving restful and healthy sleep. With its commitment to innovation, quality, and customer satisfaction, **Everbright Bedding** has established itself as a dependable leader in mattress manufacturing. Whether for residential or commercial use, Everbright Bedding continues to craft mattresses that deliver comfort, support, and long-term value.
+### Details:
+
+**Business Name:** Guangzhou Everbright Bedding LTD. <br>
+**Phone No:** +86 18022358342 <br>
+**Email Address:** office@ebspring.cn <br>
+**Website:** [https://everbrightbedding.com/](https://everbrightbedding.com/) <br>
